@@ -91,9 +91,9 @@ module tube_shell(k) {
 module petal(bandpoly, a, ang) rotate([0, 0, a]) rotate_extrude(angle = ang) polygon(bandpoly);
 
 // cube face (cube + letter beads): a petal that starts as an arc on the tube, so
-// nothing hangs in mid-air, and swells into a flat face with rounded corners.
+// nothing hangs in mid-air, and swells into a gently bowed face with soft corners.
 // Every point of the band is moved in or out by where it sits round the face.
-function face_out(b, f) = let(c = b[8], w = b[10]/cos(f), p = 24) pow(pow(w, -p) + pow(c, -p), -1/p);
+function face_out(b, f) = let(c = b[8], w = b[10]/cos(f), p = 7) pow(pow(w, -p) + pow(c, -p), -1/p);
 function face_k(b, f) = (face_out(b, f) - R0(b[0]))/(b[8] - R0(b[0]));
 module cube_face(b, a, band, with_letter) {
     n = len(band); st = 24; half = 45*COVER; r0 = (band[0][0] + band[n - 1][0])/2;

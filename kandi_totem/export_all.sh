@@ -7,7 +7,7 @@ OS="${OPENSCAD:-openscad}"
 cd "$(dirname "$0")"
 mkdir -p stl
 failed=()
-DUCK_IN="${DUCK_IN:-16}"   # duck length in inches; 16 needs a 335 mm bed, 11.5 fits a 220 mm one
+DUCK_SCALE="${DUCK_SCALE:-1.05}"   # 1.05 is the biggest duck that fits a 220 mm bed
 
 run () {  # file out.stl -D args...
   local f="$1" name="$2" out="stl/$2"; shift 2
@@ -27,9 +27,8 @@ for p in top_cap base_cap leg_outer leg_lip leg_mid leg_mid2 leg_inner leg_pin p
 done
 echo "   (legs: print 3 of each stage + 3 leg_lip + 3 pins; 3 feet; 6 tent stakes; 4 S-hooks)"
 
-# --- Alleyquack v7 (ring stacks, print-in-place) ---
-for p in body_top body_bottom head_top head_bottom bill_top bill_bottom tail tail_pins; do
-  run alleyquack.scad "alleyquack_$p.stl" -D "part=\"$p\"" -D "duck_length_in=$DUCK_IN"
-done
+# --- Alleyquack v8 (smooth duck; needs python3 with scikit-image shapely trimesh manifold3d) ---
+echo "-> stl/duck_*.stl"
+python3 duck_design.py stl "$DUCK_SCALE" || failed+=("duck")
 if [ ${#failed[@]} -gt 0 ]; then echo "Finished, but ${#failed[@]} part(s) FAILED: ${failed[*]}"; exit 1; fi
 echo "Done."

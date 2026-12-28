@@ -13,7 +13,7 @@ BEAD_Z0, BEAD_Z1 = COLP + TONGUE + 6, HS - 6 # bead zone on each tube
 EXT = HS - COLP - 1.5                         # pop-out per joint (tether length)
 FOOT_R, FOOT_H = 2*T + JOG_CLR, 1.6           # ring at the foot of each bead: ties BOTH petal layers to the tube
 BAR_T = 3                                     # cord bar across the bottom of each tube (each nested tube rests on it)
-CORNER = 6.0                                  # cube corners stand this much further out than the faces
+CORNER = 4.5                                  # cube corners stand this much further out than the faces: a soft, pillowy cube
 R0 = lambda k: (OD_TOP + (NSEC - 1 - k)*2*STEP)/2   # tube outside radius
 RF_MIN = 12.5                                 # min bend radius anywhere in a petal
 PETG_STRAIN = 0.02                            # keep bending strain under 2 %
@@ -73,12 +73,12 @@ def arclen(pts): return sum(math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i]
 # ---------------- bead catalogue ----------------
 #   type: (V as fraction of B, base bend, outer bend, petals, star?)
 SHAPES = {
-    "pony":    dict(V=0.6,  rb=12.5, rf=13, N=10),      # barrel with a flat waist band
+    "pony":    dict(V=0.35, rb=12.5, rf=18, N=10),      # soft barrel
     "ball":    dict(V=0.15, rb=12.5, rf=22, N=10),      # as round as a 45° print allows
     "crystal": dict(V=0.0,  rb=12.5, rf=12.5, N=8),     # faceted bicone, pointy middle
     "star":    dict(V=0.3,  rb=12.5, rf=14, N=10, small=0.5),  # 5 big + 5 small petals = star from above
-    "cube":    dict(V=1.0,  rb=12.5, rf=12.5, N=4),     # 4 flat faces (2 fold under, 2 over)
-    "letter":  dict(V=1.0,  rb=12.5, rf=12.5, N=4),     # letter cube: 4 flat faces, big letter front + back
+    "cube":    dict(V=1.0,  rb=12.5, rf=17, N=4),     # 4 flat faces (2 fold under, 2 over)
+    "letter":  dict(V=1.0,  rb=12.5, rf=17, N=4),     # letter cube: 4 flat faces, big letter front + back
 }
 LETTERS = {1:"K", 2:"C", 3:"A", 4:"U", 5:"Q", 6:"Y", 7:"E", 8:"L", 9:"L", 10:"A"}   # reads ALLEYQUACK top-down
 OTHER = ["ball", "pony", "cube", "star", "crystal"]
@@ -93,7 +93,7 @@ def make_bead(k, shape, z_base, small=False):
     if small: B = min(B, 14.0)
     V = s["V"]*B
     if shape == "letter": V = 30.0
-    if shape == "cube":   V = 10.0
+    if shape == "cube":   V = 7.0
     prof_even = rounded_profile(r0, B, V, s["rb"], s["rf"], 1.2)
     prof_odd  = rounded_profile(r0, B, V, s["rb"], s["rf"], 1.2, jog=T + JOG_CLR)
     prof_small = None
@@ -143,7 +143,7 @@ def run_tests(beads):
         else:
             w = panel_w(b); rf = face_r(b)
             check(f"{tag}: faces fold in 2 layers", 2*w <= 2*math.pi*(b["r0"] + T) - 4, f"2 faces per layer {2*w:.0f} mm vs {2*math.pi*(b['r0']+T):.0f} mm round the tube")
-            check(f"{tag}: reads as a cube", rmax - rf >= 5, f"faces {2*rf:.0f} mm across, corners {2*rmax:.0f} mm")
+            check(f"{tag}: reads as a cube", rmax - rf >= 4, f"faces {2*rf:.0f} mm across, corners {2*rmax:.0f} mm")
             if b["shape"] == "letter":
                 check(f"{tag}: big letter", letter_size(b) >= 30 and letter_size(b)/2 < face_r(b)*math.tan(math.radians(45*COVER)), f"letter {letter_size(b):.0f} mm tall")
         check(f"{tag}: every petal is joined to the tube", FOOT_R >= T + JOG_CLR + T - 1e-9, f"foot ring reaches {FOOT_R:.2f} mm, outer petals end at {2*T + JOG_CLR:.2f} mm")
@@ -157,7 +157,7 @@ def run_tests(beads):
     # 6. overall sizes
     open_pole = HS + (NSEC - 1)*EXT
     check("tubes fit a 250 mm tall printer", HS <= 250, f"{HS} mm")
-    total = BASE_LIFT + open_pole + 8 + 369
+    total = BASE_LIFT + open_pole + 8 + 226       # 226 = the v8 duck
     check("totem with Alleyquack under 10 ft", total <= 3048, f"{total/25.4/12:.2f} ft ({total:.0f} mm)")
     biggest = max(2*(b["r0"] + b["B"] + T) for b in beads)
     closed = HS + 10 + (NSEC - 2)*BAR_T      # tube 1 rests on the base cap, every other tube on the cord bar below it
