@@ -12,9 +12,15 @@ This set supersedes the 1.2 mm folders. Every tray prints on one plate.
 | 05 | 3 hat panels | 4 h 25 min | 16.8 g |
 | 06 | Top cup, hat panel, 2 flowstars | 4 h 02 min | 17.5 g |
 | 07 | Top cup, 2 hat trims, end star R | 3 h 26 min | 14.4 g |
-| 08 | Hat trim and 8 flowstars | 4 h 43 min | 28.8 g |
+| 08 | Hat trim and 8 flowstars | 4 h 39 min | 28.4 g |
 
 **Total:** about 30 h and 132 g. These are OrcaSlicer estimates.
+
+## Rhinestones
+- **Stones:** Honbay 6 × 10 mm rhombus flatback, crystal AB, non-hotfix.
+- **Pockets:** 6.6 × 11 mm, about 0.5 mm deep with a 0.32 mm floor.
+- **Count:** 272 in total: cups 2×26, pennants 6×7, flowstars 12×8, hat panels 6×11, hat trim 4×4. Buy 3 packs of 100.
+- **Gluing:** E6000 Fabri-Fuse or Gem-Tac. Scuff the floor first and let it cure for 24 h.
 
 ## Settings
 - **Layers:** 0.16 mm, so the 0.8 mm lace prints in 5 layers. The 1.5 mm stars print to about 1.44 mm.
