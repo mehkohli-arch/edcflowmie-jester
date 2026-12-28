@@ -17,8 +17,8 @@ OUT='harlequin_lace'; os.makedirs(OUT,exist_ok=True)
 LW=0.8; LH=0.3
 W_,H_=20.0,28.0                       # diamond cell size
 COLS=['lavender','yellow','pink','yellow']
-STONE_W=float(os.environ.get('STONE_W',5.0))   # rhombus flatback, short tip-to-tip (mm)
-STONE_H=float(os.environ.get('STONE_H',8.0))   # long tip-to-tip (mm)
+STONE_W=float(os.environ.get('STONE_W',6.0))   # rhombus flatback, short tip-to-tip (mm)
+STONE_H=float(os.environ.get('STONE_H',10.0))   # long tip-to-tip (mm)
 CLEAR=0.3                                      # gap all round so the stone drops in
 BEZEL=0.8                                      # rim wall width
 def rhomb(cx,cy,wd,ht): return Polygon([(cx,cy+ht/2),(cx+wd/2,cy),(cx,cy-ht/2),(cx-wd/2,cy)])
