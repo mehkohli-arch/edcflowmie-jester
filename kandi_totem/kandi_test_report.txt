@@ -1,39 +1,45 @@
 PASS  tube  1 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  1 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  1 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.52 % (limit 2 %)
-PASS  tube  1 letter : faces fold in 2 layers              2 faces per layer 226 mm vs 301 mm round the tube
-PASS  tube  1 letter : faces don't collide at the corners  half face 56.6 mm vs face distance 62.9 mm
-PASS  tube  1 letter : reads as a cube                     face 113 mm wide, 126 mm across
-PASS  tube  1 letter : big letter                          letter 39 mm tall
+PASS  tube  1 letter : faces fold in 2 layers              2 faces per layer 205 mm vs 301 mm round the tube
+PASS  tube  1 letter : reads as a cube                     faces 126 mm across, corners 138 mm
+PASS  tube  1 letter : big letter                          letter 36 mm tall
+PASS  tube  1 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  1 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  1 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  1 pony    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  1 pony    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  1 pony   : folds without cracking              bend strain 2.00 % / wrap strain 0.12 % (limit 2 %)
 PASS  tube  1 pony   : petals fit when folded (2 layers)   petal width 36.9 mm vs room 60.1 mm per layer
 PASS  tube  1 pony   : looks solid when open               petals cover 95 % of the bead, outer Ø 124 mm
+PASS  tube  1 pony   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  1 pony   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  1 pony   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  2 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  2 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  2 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.56 % (limit 2 %)
-PASS  tube  2 letter : faces fold in 2 layers              2 faces per layer 215 mm vs 281 mm round the tube
-PASS  tube  2 letter : faces don't collide at the corners  half face 53.7 mm vs face distance 59.7 mm
-PASS  tube  2 letter : reads as a cube                     face 107 mm wide, 119 mm across
-PASS  tube  2 letter : big letter                          letter 39 mm tall
+PASS  tube  2 letter : faces fold in 2 layers              2 faces per layer 196 mm vs 281 mm round the tube
+PASS  tube  2 letter : reads as a cube                     faces 119 mm across, corners 131 mm
+PASS  tube  2 letter : big letter                          letter 36 mm tall
+PASS  tube  2 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  2 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  2 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  2 cube    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  2 cube    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  2 cube   : folds without cracking              bend strain 2.00 % / wrap strain 0.56 % (limit 2 %)
-PASS  tube  2 cube   : faces fold in 2 layers              2 faces per layer 211 mm vs 281 mm round the tube
-PASS  tube  2 cube   : faces don't collide at the corners  half face 52.8 mm vs face distance 58.7 mm
-PASS  tube  2 cube   : reads as a cube                     face 106 mm wide, 117 mm across
+PASS  tube  2 cube   : faces fold in 2 layers              2 faces per layer 175 mm vs 281 mm round the tube
+PASS  tube  2 cube   : reads as a cube                     faces 105 mm across, corners 117 mm
+PASS  tube  2 cube   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  2 cube   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  2 cube   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  3 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  3 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  3 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.60 % (limit 2 %)
-PASS  tube  3 letter : faces fold in 2 layers              2 faces per layer 204 mm vs 261 mm round the tube
-PASS  tube  3 letter : faces don't collide at the corners  half face 50.9 mm vs face distance 56.6 mm
-PASS  tube  3 letter : reads as a cube                     face 102 mm wide, 113 mm across
-PASS  tube  3 letter : big letter                          letter 39 mm tall
+PASS  tube  3 letter : faces fold in 2 layers              2 faces per layer 187 mm vs 261 mm round the tube
+PASS  tube  3 letter : reads as a cube                     faces 113 mm across, corners 125 mm
+PASS  tube  3 letter : big letter                          letter 36 mm tall
+PASS  tube  3 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  3 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  3 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  3 star    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  3 star    odd: prints without supports         steepest lean 45.0° (limit 45°)
@@ -41,71 +47,85 @@ PASS  tube  3 star    small: prints without supports       steepest lean 45.0° 
 PASS  tube  3 star   : folds without cracking              bend strain 2.00 % / wrap strain 0.15 % (limit 2 %)
 PASS  tube  3 star   : petals fit when folded (2 layers)   petal width 33.2 mm vs room 52.2 mm per layer
 PASS  tube  3 star   : looks solid when open               petals cover 95 % of the bead, outer Ø 111 mm
+PASS  tube  3 star   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  3 star   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  3 star   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  4 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  4 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  4 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.65 % (limit 2 %)
-PASS  tube  4 letter : faces fold in 2 layers              2 faces per layer 192 mm vs 241 mm round the tube
-PASS  tube  4 letter : faces don't collide at the corners  half face 48.1 mm vs face distance 53.4 mm
-PASS  tube  4 letter : reads as a cube                     face 96 mm wide, 107 mm across
-PASS  tube  4 letter : big letter                          letter 39 mm tall
+PASS  tube  4 letter : faces fold in 2 layers              2 faces per layer 177 mm vs 241 mm round the tube
+PASS  tube  4 letter : reads as a cube                     faces 107 mm across, corners 119 mm
+PASS  tube  4 letter : big letter                          letter 36 mm tall
+PASS  tube  4 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  4 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  4 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  4 crystal even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  4 crystal odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  4 crystal: folds without cracking              bend strain 2.00 % / wrap strain 0.17 % (limit 2 %)
 PASS  tube  4 crystal: petals fit when folded (2 layers)   petal width 39.1 mm vs room 60.3 mm per layer
 PASS  tube  4 crystal: looks solid when open               petals cover 95 % of the bead, outer Ø 105 mm
+PASS  tube  4 crystal: every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  4 crystal: foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  4 crystal: folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  5 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  5 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  5 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.71 % (limit 2 %)
-PASS  tube  5 letter : faces fold in 2 layers              2 faces per layer 181 mm vs 221 mm round the tube
-PASS  tube  5 letter : faces don't collide at the corners  half face 45.2 mm vs face distance 50.2 mm
-PASS  tube  5 letter : reads as a cube                     face 90 mm wide, 100 mm across
-PASS  tube  5 letter : big letter                          letter 39 mm tall
+PASS  tube  5 letter : faces fold in 2 layers              2 faces per layer 168 mm vs 221 mm round the tube
+PASS  tube  5 letter : reads as a cube                     faces 100 mm across, corners 112 mm
+PASS  tube  5 letter : big letter                          letter 36 mm tall
+PASS  tube  5 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  5 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  5 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  5 ball    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  5 ball    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  5 ball   : folds without cracking              bend strain 2.00 % / wrap strain 0.20 % (limit 2 %)
 PASS  tube  5 ball   : petals fit when folded (2 layers)   petal width 29.4 mm vs room 44.3 mm per layer
 PASS  tube  5 ball   : looks solid when open               petals cover 95 % of the bead, outer Ø 98 mm
+PASS  tube  5 ball   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  5 ball   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  5 ball   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  6 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  6 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  6 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.78 % (limit 2 %)
-PASS  tube  6 letter : faces fold in 2 layers              2 faces per layer 170 mm vs 202 mm round the tube
-PASS  tube  6 letter : faces don't collide at the corners  half face 42.4 mm vs face distance 47.1 mm
-PASS  tube  6 letter : reads as a cube                     face 85 mm wide, 94 mm across
-PASS  tube  6 letter : big letter                          letter 39 mm tall
+PASS  tube  6 letter : faces fold in 2 layers              2 faces per layer 158 mm vs 202 mm round the tube
+PASS  tube  6 letter : reads as a cube                     faces 94 mm across, corners 106 mm
+PASS  tube  6 letter : big letter                          letter 36 mm tall
+PASS  tube  6 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  6 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  6 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  6 pony    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  6 pony    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  6 pony   : folds without cracking              bend strain 2.00 % / wrap strain 0.24 % (limit 2 %)
 PASS  tube  6 pony   : petals fit when folded (2 layers)   petal width 27.5 mm vs room 40.3 mm per layer
 PASS  tube  6 pony   : looks solid when open               petals cover 95 % of the bead, outer Ø 92 mm
+PASS  tube  6 pony   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  6 pony   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  6 pony   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  7 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  7 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  7 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.86 % (limit 2 %)
-PASS  tube  7 letter : faces fold in 2 layers              2 faces per layer 158 mm vs 182 mm round the tube
-PASS  tube  7 letter : faces don't collide at the corners  half face 39.6 mm vs face distance 44.0 mm
-PASS  tube  7 letter : reads as a cube                     face 79 mm wide, 88 mm across
-PASS  tube  7 letter : big letter                          letter 39 mm tall
+PASS  tube  7 letter : faces fold in 2 layers              2 faces per layer 149 mm vs 182 mm round the tube
+PASS  tube  7 letter : reads as a cube                     faces 88 mm across, corners 100 mm
+PASS  tube  7 letter : big letter                          letter 36 mm tall
+PASS  tube  7 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  7 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  7 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  7 cube    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  7 cube    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  7 cube   : folds without cracking              bend strain 2.00 % / wrap strain 0.86 % (limit 2 %)
-PASS  tube  7 cube   : faces fold in 2 layers              2 faces per layer 155 mm vs 182 mm round the tube
-PASS  tube  7 cube   : faces don't collide at the corners  half face 38.7 mm vs face distance 43.0 mm
-PASS  tube  7 cube   : reads as a cube                     face 77 mm wide, 86 mm across
+PASS  tube  7 cube   : faces fold in 2 layers              2 faces per layer 128 mm vs 182 mm round the tube
+PASS  tube  7 cube   : reads as a cube                     faces 74 mm across, corners 86 mm
+PASS  tube  7 cube   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  7 cube   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  7 cube   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  8 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  8 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  8 letter : folds without cracking              bend strain 2.00 % / wrap strain 0.97 % (limit 2 %)
-PASS  tube  8 letter : faces fold in 2 layers              2 faces per layer 147 mm vs 162 mm round the tube
-PASS  tube  8 letter : faces don't collide at the corners  half face 36.7 mm vs face distance 40.8 mm
-PASS  tube  8 letter : reads as a cube                     face 73 mm wide, 82 mm across
-PASS  tube  8 letter : big letter                          letter 39 mm tall
+PASS  tube  8 letter : faces fold in 2 layers              2 faces per layer 140 mm vs 162 mm round the tube
+PASS  tube  8 letter : reads as a cube                     faces 82 mm across, corners 94 mm
+PASS  tube  8 letter : big letter                          letter 36 mm tall
+PASS  tube  8 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  8 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  8 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  8 star    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  8 star    odd: prints without supports         steepest lean 45.0° (limit 45°)
@@ -113,49 +133,58 @@ PASS  tube  8 star    small: prints without supports       steepest lean 45.0° 
 PASS  tube  8 star   : folds without cracking              bend strain 2.00 % / wrap strain 0.34 % (limit 2 %)
 PASS  tube  8 star   : petals fit when folded (2 layers)   petal width 23.8 mm vs room 32.4 mm per layer
 PASS  tube  8 star   : looks solid when open               petals cover 95 % of the bead, outer Ø 80 mm
+PASS  tube  8 star   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  8 star   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  8 star   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  9 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  9 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  9 letter : folds without cracking              bend strain 2.00 % / wrap strain 1.10 % (limit 2 %)
-PASS  tube  9 letter : faces fold in 2 layers              2 faces per layer 129 mm vs 142 mm round the tube
-PASS  tube  9 letter : faces don't collide at the corners  half face 32.3 mm vs face distance 35.9 mm
-PASS  tube  9 letter : reads as a cube                     face 65 mm wide, 72 mm across
-PASS  tube  9 letter : big letter                          letter 39 mm tall
+PASS  tube  9 letter : faces fold in 2 layers              2 faces per layer 125 mm vs 142 mm round the tube
+PASS  tube  9 letter : reads as a cube                     faces 72 mm across, corners 84 mm
+PASS  tube  9 letter : big letter                          letter 36 mm tall
+PASS  tube  9 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  9 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  9 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube  9 crystal even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube  9 crystal odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube  9 crystal: folds without cracking              bend strain 2.00 % / wrap strain 0.42 % (limit 2 %)
 PASS  tube  9 crystal: petals fit when folded (2 layers)   petal width 27.3 mm vs room 35.6 mm per layer
 PASS  tube  9 crystal: looks solid when open               petals cover 95 % of the bead, outer Ø 73 mm
+PASS  tube  9 crystal: every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube  9 crystal: foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube  9 crystal: folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube 10 letter  even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube 10 letter  odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube 10 letter : folds without cracking              bend strain 2.00 % / wrap strain 1.28 % (limit 2 %)
-PASS  tube 10 letter : faces fold in 2 layers              2 faces per layer 111 mm vs 123 mm round the tube
-PASS  tube 10 letter : faces don't collide at the corners  half face 27.8 mm vs face distance 30.9 mm
-PASS  tube 10 letter : reads as a cube                     face 56 mm wide, 62 mm across
-PASS  tube 10 letter : big letter                          letter 39 mm tall
+PASS  tube 10 letter : faces fold in 2 layers              2 faces per layer 110 mm vs 123 mm round the tube
+PASS  tube 10 letter : reads as a cube                     faces 62 mm across, corners 74 mm
+PASS  tube 10 letter : big letter                          letter 36 mm tall
+PASS  tube 10 letter : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube 10 letter : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube 10 letter : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
 PASS  tube 10 ball    even: prints without supports        steepest lean 45.0° (limit 45°)
 PASS  tube 10 ball    odd: prints without supports         steepest lean 45.0° (limit 45°)
 PASS  tube 10 ball   : folds without cracking              bend strain 2.00 % / wrap strain 0.54 % (limit 2 %)
 PASS  tube 10 ball   : petals fit when folded (2 layers)   petal width 20.0 mm vs room 24.5 mm per layer
 PASS  tube 10 ball   : looks solid when open               petals cover 95 % of the bead, outer Ø 67 mm
+PASS  tube 10 ball   : every petal is joined to the tube   foot ring reaches 1.30 mm, outer petals end at 1.30 mm
+PASS  tube 10 ball   : foot ring clears the rim            1.30 mm in a 1.55 mm gap
 PASS  tube 10 ball   : folded stack fits between tubes     stack 1.30 mm in a 1.55 mm gap
-PASS  tube  1: beads fit on the tube                       beads end at 223 mm of 245 (zone ends 239)
-PASS  tube  2: beads fit on the tube                       beads end at 237 mm of 245 (zone ends 239)
-PASS  tube  3: beads fit on the tube                       beads end at 220 mm of 245 (zone ends 239)
-PASS  tube  4: beads fit on the tube                       beads end at 215 mm of 245 (zone ends 239)
-PASS  tube  5: beads fit on the tube                       beads end at 224 mm of 245 (zone ends 239)
-PASS  tube  6: beads fit on the tube                       beads end at 223 mm of 245 (zone ends 239)
-PASS  tube  7: beads fit on the tube                       beads end at 237 mm of 245 (zone ends 239)
-PASS  tube  8: beads fit on the tube                       beads end at 220 mm of 245 (zone ends 239)
-PASS  tube  9: beads fit on the tube                       beads end at 210 mm of 245 (zone ends 239)
-PASS  tube 10: beads fit on the tube                       beads end at 214 mm of 245 (zone ends 239)
+PASS  tube  1: beads fit on the tube                       beads end at 228 mm of 245 (zone ends 239)
+PASS  tube  2: beads fit on the tube                       beads end at 230 mm of 245 (zone ends 239)
+PASS  tube  3: beads fit on the tube                       beads end at 225 mm of 245 (zone ends 239)
+PASS  tube  4: beads fit on the tube                       beads end at 220 mm of 245 (zone ends 239)
+PASS  tube  5: beads fit on the tube                       beads end at 229 mm of 245 (zone ends 239)
+PASS  tube  6: beads fit on the tube                       beads end at 228 mm of 245 (zone ends 239)
+PASS  tube  7: beads fit on the tube                       beads end at 230 mm of 245 (zone ends 239)
+PASS  tube  8: beads fit on the tube                       beads end at 225 mm of 245 (zone ends 239)
+PASS  tube  9: beads fit on the tube                       beads end at 215 mm of 245 (zone ends 239)
+PASS  tube 10: beads fit on the tube                       beads end at 219 mm of 245 (zone ends 239)
 PASS  tubes fit a 250 mm tall printer                      245 mm
 PASS  totem with Alleyquack under 10 ft                    9.73 ft (2967 mm)
-PASS  closed pole size                                     245 mm tall x 101 mm wide can
-PASS  biggest bead                                         Ø 126 mm
+PASS  closed pole size                                     282 mm tall x 101 mm wide (plus the top cap)
+PASS  nested beads stay inside the tube around them        folded petals end below the rim
+PASS  biggest bead                                         Ø 138 mm
 
 ALL PASS
 PASS  collar slides with clearance                         0.35 mm sliding clearance
@@ -164,17 +193,82 @@ PASS  click tongues flex safely                            tongue strain 0.20 %
 PASS  folded petals pass the rim                           folded 1.30 mm, rim gap 1.55 mm
 PASS  tether length per joint                              209.5 mm between knots
 JOINTS ALL PASS
-PASS  legs reach the ground                                leg 670 mm, hinge 462 mm up
-PASS  wide, stable stance                                  feet 556 mm from centre (44" across), legs at 46° from vertical
-PASS  legs fold flat against the closed can                folded leg 212 mm vs hinge 212 mm above the can bottom
-PASS  bags hang clear of the ground                        hooks 485 mm (19.1") up — fits a hydration pack / small backpack
-PASS  thinnest leg stage is printable                      leg stages Ø 28.0, 22.4, 16.8, 11.2 mm
+PASS  legs reach the ground                                leg 701 mm, hinge 479 mm up
+PASS  wide, stable stance                                  feet 590 mm from centre (46" across), legs at 47° from vertical
+PASS  folded feet tuck under the can                       foot top 4.5 mm below the can, base cap is 3 mm
+PASS  outer leg prints upright                             231 mm
+PASS  bags hang clear of the ground                        hooks 485 mm (19.1") up
+PASS  thinnest leg stage is printable                      leg stages Ø 36.0, 29.2, 22.4, 15.6 mm
+PASS  legs carry the totem itself                          11.4 kg total, so about 7.6 kg of bags (estimate, 15 MPa across layers)
+PASS  leg strap length                                     257 mm from the base cap to each leg collar: this sets the leg angle
 LEGS + HOOKS ALL PASS
 PASS  hook ring sits on the hinge flange                   rests on flange top, skirt clears flange edge by 0.5 mm
+PASS  hook ring fits a 220 mm bed                          211 mm wide
 PASS  hook ring can't spin into a leg                      leg-hinge slots 24 mm wide over 22 mm hinge lugs
 PASS  hooks sit between the legs                           60° from the nearest leg
 PASS  hooks clear the lowest beads when open               hooks top out at 263 mm, first bead starts at 264 mm
 PASS  hook ring top stays below the rim                    ring rests 6 mm below the rim
-PASS  each hook holds a 20 lb pack                         arm stress 1.7 MPa at 9 kg (PETG ~45 MPa)
+PASS  each hook arm takes 5 kg                             arm stress 18.2 MPa at 5 kg (PETG ~45 MPa); the legs limit the total first
 HOOKS ALL PASS
 42 petal polygons checked, 0 bad
+PASS  pole_tube_0: one solid piece that fits the printer   1 piece, 161 x 147 x 245 mm, 288 g if solid
+PASS  pole_tube_1: one solid piece that fits the printer   1 piece, 125 x 127 x 245 mm, 205 g if solid
+PASS  pole_tube_2: one solid piece that fits the printer   1 piece, 119 x 121 x 245 mm, 191 g if solid
+PASS  pole_tube_3: one solid piece that fits the printer   1 piece, 113 x 115 x 245 mm, 176 g if solid
+PASS  pole_tube_4: one solid piece that fits the printer   1 piece, 107 x 108 x 245 mm, 163 g if solid
+PASS  pole_tube_5: one solid piece that fits the printer   1 piece, 101 x 102 x 245 mm, 151 g if solid
+PASS  pole_tube_6: one solid piece that fits the printer   1 piece, 94 x 96 x 245 mm, 138 g if solid
+PASS  pole_tube_7: one solid piece that fits the printer   1 piece, 88 x 90 x 245 mm, 124 g if solid
+PASS  pole_tube_8: one solid piece that fits the printer   1 piece, 82 x 83 x 245 mm, 110 g if solid
+PASS  pole_tube_9: one solid piece that fits the printer   1 piece, 75 x 75 x 245 mm, 95 g if solid
+PASS  pole_tube_10: one solid piece that fits the printer  1 piece, 69 x 68 x 245 mm, 82 g if solid
+PASS  top_cap: one solid piece that fits the printer       1 piece, 38 x 38 x 68 mm, 72 g if solid
+PASS  base_cap: one solid piece that fits the printer      1 piece, 101 x 101 x 13 mm, 56 g if solid
+PASS  leg_outer: one solid piece that fits the printer     1 piece, 36 x 36 x 230 mm, 74 g if solid
+PASS  leg_lip: one solid piece that fits the printer       1 piece, 41 x 51 x 16 mm, 7 g if solid
+PASS  leg_mid: one solid piece that fits the printer       1 piece, 31 x 31 x 190 mm, 51 g if solid
+PASS  leg_mid2: one solid piece that fits the printer      1 piece, 24 x 24 x 190 mm, 38 g if solid
+PASS  leg_inner: one solid piece that fits the printer     1 piece, 17 x 17 x 190 mm, 25 g if solid
+PASS  leg_pin: one solid piece that fits the printer       1 piece, 9 x 9 x 30 mm, 1 g if solid
+PASS  pack_ring: one solid piece that fits the printer     1 piece, 211 x 184 x 42 mm, 221 g if solid
+PASS  leg_foot: one solid piece that fits the printer      1 piece, 74 x 64 x 16 mm, 35 g if solid
+PASS  tent_stake: one solid piece that fits the printer    1 piece, 34 x 34 x 200 mm, 24 g if solid
+PASS  s_hook: one solid piece that fits the printer        1 piece, 30 x 54 x 6 mm, 5 g if solid
+PASS  tube 1 nests into tube 0 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 1 stands open on tube 0                         0.0 mm3
+PASS  tube 2 nests into tube 1 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 2 stands open on tube 1                         0.0 mm3
+PASS  tube 3 nests into tube 2 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 3 stands open on tube 2                         0.0 mm3
+PASS  tube 4 nests into tube 3 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 4 stands open on tube 3                         0.0 mm3
+PASS  tube 5 nests into tube 4 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 5 stands open on tube 4                         0.0 mm3
+PASS  tube 6 nests into tube 5 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 6 stands open on tube 5                         0.0 mm3
+PASS  tube 7 nests into tube 6 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 7 stands open on tube 6                         0.0 mm3
+PASS  tube 8 nests into tube 7 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 8 stands open on tube 7                         0.0 mm3
+PASS  tube 9 nests into tube 8 (feet of beads included)    0.0 mm3, clicks left out
+PASS  tube 9 stands open on tube 8                         0.0 mm3
+PASS  tube 10 nests into tube 9 (feet of beads included)   0.0 mm3, clicks left out
+PASS  tube 10 stands open on tube 9                        0.0 mm3
+PASS  stage 2 drops into the outer leg, 0 mm up            
+PASS  stage 2 drops into the outer leg, 60 mm up           
+PASS  stage 2 drops into the outer leg, 150 mm up          
+PASS  stage 2 drops into the outer leg, 250 mm up          
+PASS  lip collar goes over the leg end                     
+PASS  leg end fits the foot                                
+PASS  stage 2 stands open                                  
+PASS  stage 3 stands open                                  
+PASS  stage 4 stands open                                  
+PASS  hook ring drops over the hinges                      
+PASS  leg swings clear at 0 degrees                        0.0 mm3
+PASS  leg swings clear at 10 degrees                       0.0 mm3
+PASS  leg swings clear at 20 degrees                       0.0 mm3
+PASS  leg swings clear at 30 degrees                       0.0 mm3
+PASS  leg swings clear at 40 degrees                       0.0 mm3
+PASS  leg swings clear at 47 degrees                       0.0 mm3
+
+MESHES ALL PASS
