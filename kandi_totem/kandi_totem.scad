@@ -158,7 +158,7 @@ module base_extras() {
 module base_cap_cut() {
     ri = R0(0) - PW;
     for (a = [0, 120, 240]) rotate([0, 0, a]) {
-        translate([ri - 1, -4, -1]) cube([2.2, 8, 9]);
+        translate([ri - 1, -4, -1]) cube([2.2, 8, 9.5]);   // tall enough for the lug to reach the turning slot
         rotate_extrude(angle = 30) translate([ri - 1, 5]) square([2.2, 3.5]);
     }
 }
@@ -293,6 +293,7 @@ module leg_foot() {
         for (i = [0:7]) rotate([0, 0, i*45 + 22.5]) translate([FOOT_D/2 - 12, -2, -1]) cube([20, 4, FOOT_RIDGE + 1]);   // grip grooves, cut in so the foot sits flat on the bed
         along() cylinder(d = od + 0.4, h = 60);                                  // leg glues in, 22 mm deep
         translate([FOOT_D/2 - 1, 0, -1]) cylinder(d = STAKE_D + 0.6, h = 60, $fn = 32);   // stake hole
+        translate([FOOT_D/2 - 1, 0, FOOT_T]) cylinder(d = STAKE_HEAD + 2, h = 60);          // room for the stake's head
     }
 }
 

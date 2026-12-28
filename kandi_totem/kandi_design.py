@@ -223,6 +223,7 @@ LEG_LIMIT = 15.0                            # MPa across the print layers: PETG 
 TOTEM_KG = 3.8                              # printed parts 2.8 kg + about 1 kg for duck and lights: weigh yours
 def LEG_OD(i): return LEG_OD0 - i*2*(LEG_PW + LEG_CLR + LEG_BUSH)
 FOOT_END = 8.0                              # height of the leg end inside the foot
+FOOT_T = 8                                  # foot thickness, as in kandi_totem.scad
 def leg_len_open(): return LEG_PIV + LEG_LEN + (LEG_STAGES - 1)*LEG_EXT            # pin to the end of the leg
 def leg_angle(): return math.acos((BASE_LIFT + PIVOT_Z - FOOT_END)/leg_len_open())
 def leg_capacity():

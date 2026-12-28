@@ -258,6 +258,8 @@ PASS  stage 2 drops into the outer leg, 0 mm up
 PASS  stage 2 drops into the outer leg, 60 mm up           
 PASS  stage 2 drops into the outer leg, 150 mm up          
 PASS  stage 2 drops into the outer leg, 250 mm up          
+PASS  stake sits flat on the foot                          
+PASS  base cap pushes in and turns                         
 PASS  lip collar goes over the leg end                     
 PASS  leg end fits the foot                                
 PASS  stage 2 stands open                                  
