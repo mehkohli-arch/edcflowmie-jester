@@ -1,6 +1,6 @@
 {
  "type": "filament",
- "name": "SUNLU TPU 90A - lace v2",
+ "name": "SUNLU TPU 90A - lace v3",
  "from": "User",
  "instantiation": "true",
  "filament_type": [
@@ -89,6 +89,15 @@
   "50"
  ],
  "filament_retraction_minimum_travel": [
+  "2"
+ ],
+ "fan_cooling_layer_time": [
+  "1000"
+ ],
+ "slow_down_layer_time": [
+  "5"
+ ],
+ "full_fan_speed_layer": [
   "2"
  ]
 }

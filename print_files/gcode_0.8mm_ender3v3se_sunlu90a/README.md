@@ -20,6 +20,7 @@ This set supersedes the 1.2 mm folders. Every tray prints on one plate.
 - **Layers:** 0.16 mm, so the 0.8 mm lace prints in 5 layers. The 1.5 mm stars print to about 1.44 mm.
 - **Walls and fill:** 2 walls, 100% infill, Arachne thin walls on.
 - **Speed:** max flow 2.5 mm³/s. First layer 12 mm/s with the fan off.
+- **Cooling:** the fan runs at 70% or more from layer 2 to the end. Earlier versions left it off on the big trays.
 - **Temperatures:** bed 50 °C, nozzle 225 °C (228 °C for the first layer).
 
 ## What each print does at the start
