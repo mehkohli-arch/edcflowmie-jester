@@ -47,16 +47,19 @@ outer = M["leg_outer"].copy(); outer.apply_transform(flip); outer.apply_translat
 lip = M["leg_lip"].copy(); lip.apply_transform(flip); lip.apply_translation([0, 0, L]); lip.invert() if lip.volume < 0 else None
 m1, m2, m3, foot = M["leg_mid"], M["leg_mid2"], M["leg_inner"], M["leg_foot"].copy()
 for z in (0.05, 60, 150, 250): check(f"stage 2 drops into the outer leg, {z:.0f} mm up", hit(outer, at(m1, z)) < 1)
-foot.apply_transform(flip); foot.invert() if foot.volume < 0 else None
+A = D.leg_angle()      # undo the lean: foot in the axes of the leg, its end at the origin, foot outward along +z
+foot.apply_translation([0, 0, -D.FOOT_END]); foot.apply_transform(rot(A, [0, 1, 0])); foot.apply_transform(rot(math.pi, [0, 1, 0]))
 check("lip collar goes over the leg end", hit(outer, lip) < 1)
-check("leg end fits the foot", hit(m3, at(foot, L + 1.5)) < 1)
+check("leg end fits the foot", hit(m3, at(foot, L + 0.02)) < 1)
 for a, b, n in ((lip, m1, "stage 2"), (m1, m2, "stage 3"), (m2, m3, "stage 4")): check(f"{n} stands open", hit(a, at(b, D.LEG_EXT)) < 1)
-leg = trimesh.util.concatenate([outer, lip, at(foot, L + 16.05)])
+folded_foot = at(foot, L + 24)
 base = trimesh.util.concatenate([M["pole_tube_0"]]); cap = at(M["base_cap"], -3)
 def pose(m, ang): return at(m, D.LEG_PIV, rot(math.pi, [0, 1, 0]), rot(-math.radians(ang), [0, 1, 0]), trimesh.transformations.translation_matrix([D.R0(0) + D.PIVOT_R_OFF, 0, D.PIVOT_Z]), rot(math.radians(30), [0, 0, 1]))
 ring = M["pack_ring"].copy(); ring.apply_transform(rot(math.pi, [1, 0, 0])); ring.apply_transform(rot(math.pi, [0, 0, 1])); ring.apply_translation([0, 0, D.FL_Z + 18 + 18])
 check("hook ring drops over the hinges", hit(base, ring) < 1 and hit(base, at(ring, 5)) < 1)
 for a in (0, 10, 20, 30, 40, math.degrees(D.leg_angle())):
-    v = sum(hit(x, pose(y, a)) for x in (base, cap, ring) for y in (outer, lip) + ((leg.split()[-1],) if a == 0 else ()))
+    v = sum(hit(x, pose(y, a)) for x in (base, cap, ring) for y in (outer, lip) + ((folded_foot,) if a == 0 else ()))
     check(f"leg swings clear at {a:.0f} degrees", v < 1, f"{v:.1f} mm3")
+f = pose(at(foot, L + 3*D.LEG_EXT), math.degrees(A)); low = f.triangles[(f.face_normals[:, 2] < -0.9999)]
+check("open foot sits flat on the ground", abs(f.bounds[0][2] + D.BASE_LIFT) < 0.1 and f.area_faces[f.face_normals[:, 2] < -0.9999].sum() > 1500, f"{f.area_faces[f.face_normals[:, 2] < -0.9999].sum():.0f} mm2 of sole, {-f.bounds[0][2]:.1f} mm below the can")
 print("\nMESHES ALL PASS" if ok else "\nMESHES: SOME FAILED"); sys.exit(not ok)

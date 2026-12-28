@@ -276,19 +276,23 @@ FOOT_D    = 64;     // foot disc diameter (wider = more grip + stability)
 FOOT_T    = 8;      // foot thickness
 FOOT_RIDGE = 1.2;   // grip groove depth on the underside
 
-// foot: socket fits over the end of the bottom leg stage; grooved underside;
-// stake tab with a hole so the stake goes through the foot into the ground
+// foot: sits flat on the ground, so its socket leans by the leg angle. The leg
+// comes in from the pole side; the stake goes down through the tab on the far side.
 module leg_foot() {
     od = LEG_OD(LEG_STAGES - 1);
+    module along() translate([0, 0, FOOT_END]) rotate([0, -LEG_ANGLE, 0]) children();
     difference() {
         union() {
             cylinder(d = FOOT_D, h = FOOT_T);
             translate([FOOT_D/2 - 14, -9, 0]) cube([24, 18, FOOT_T]);            // stake tab
-            cylinder(d = od + 10, h = 16);                                       // socket collar
+            intersection() {                                                     // leaning socket
+                along() translate([0, 0, -14]) cylinder(d = od + 10, h = 36);
+                translate([-60, -30, 0]) cube([120, 60, 60]);
+            }
         }
         for (i = [0:7]) rotate([0, 0, i*45 + 22.5]) translate([FOOT_D/2 - 12, -2, -1]) cube([20, 4, FOOT_RIDGE + 1]);   // grip grooves, cut in so the foot sits flat on the bed
-        translate([0, 0, 1.5]) cylinder(d = od + 0.4, h = 20);                 // leg glues in
-        translate([FOOT_D/2 - 1, 0, -1]) cylinder(d = STAKE_D + 0.6, h = FOOT_T + 2, $fn = 32); // stake hole
+        along() cylinder(d = od + 0.4, h = 60);                                  // leg glues in, 22 mm deep
+        translate([FOOT_D/2 - 1, 0, -1]) cylinder(d = STAKE_D + 0.6, h = 60, $fn = 32);   // stake hole
     }
 }
 

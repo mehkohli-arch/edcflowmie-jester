@@ -33,7 +33,8 @@ bash export_all.sh                            # DUCK_IN=11.5 for a 220 mm bed
 | The bars the stop cord ties to were cut in half and touched nothing | Crossed bars on the bed, joined to the wall |
 | Leg stages could not be put together: the hinge blocked one end and the lip the other | The lip is a separate collar, `leg_lip`, glued on last |
 | The bottom leg stage ended in a 40 mm flare, but the foot has an 11.6 mm socket | Straight end, glued into the foot |
-| Nothing held the legs open, and the hinge cut into the base | Reshaped hinge, plus a 257 mm cord strap per leg from the base cap |
+| The feet were square to the legs, so they stood on their edges once the legs opened | The foot socket leans 48°, so the sole sits flat |
+| Nothing held the legs open, and the hinge cut into the base | Reshaped hinge, plus a 259 mm cord strap per leg from the base cap |
 | Legs were too thin to carry bags | 36 mm legs with a 2.4 mm wall |
 | The S-hook was a "3" and stood on edge | A real S, printed flat |
 | The hook ring was 237 mm wide | 211 mm, fits a 220 mm bed |

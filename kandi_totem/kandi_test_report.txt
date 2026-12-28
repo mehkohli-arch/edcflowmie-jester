@@ -193,14 +193,14 @@ PASS  click tongues flex safely                            tongue strain 0.20 %
 PASS  folded petals pass the rim                           folded 1.30 mm, rim gap 1.55 mm
 PASS  tether length per joint                              209.5 mm between knots
 JOINTS ALL PASS
-PASS  legs reach the ground                                leg 701 mm, hinge 479 mm up
-PASS  wide, stable stance                                  feet 590 mm from centre (46" across), legs at 47° from vertical
-PASS  folded feet tuck under the can                       foot top 4.5 mm below the can, base cap is 3 mm
+PASS  legs reach the ground                                leg 700 mm, hinge 479 mm up
+PASS  wide, stable stance                                  feet 596 mm from centre (47" across), legs at 48° from vertical
+PASS  folded feet clear the can                            1 mm beside it
 PASS  outer leg prints upright                             231 mm
 PASS  bags hang clear of the ground                        hooks 485 mm (19.1") up
 PASS  thinnest leg stage is printable                      leg stages Ø 36.0, 29.2, 22.4, 15.6 mm
-PASS  legs carry the totem itself                          11.4 kg total, so about 7.6 kg of bags (estimate, 15 MPa across layers)
-PASS  leg strap length                                     257 mm from the base cap to each leg collar: this sets the leg angle
+PASS  legs carry the totem itself                          11.2 kg total, so about 7.4 kg of bags (estimate, 15 MPa across layers)
+PASS  leg strap length                                     259 mm from the base cap to each leg collar: this sets the leg angle
 LEGS + HOOKS ALL PASS
 PASS  hook ring sits on the hinge flange                   rests on flange top, skirt clears flange edge by 0.5 mm
 PASS  hook ring fits a 220 mm bed                          211 mm wide
@@ -231,7 +231,7 @@ PASS  leg_mid2: one solid piece that fits the printer      1 piece, 24 x 24 x 19
 PASS  leg_inner: one solid piece that fits the printer     1 piece, 17 x 17 x 190 mm, 25 g if solid
 PASS  leg_pin: one solid piece that fits the printer       1 piece, 9 x 9 x 30 mm, 1 g if solid
 PASS  pack_ring: one solid piece that fits the printer     1 piece, 211 x 184 x 42 mm, 221 g if solid
-PASS  leg_foot: one solid piece that fits the printer      1 piece, 74 x 64 x 16 mm, 35 g if solid
+PASS  leg_foot: one solid piece that fits the printer      1 piece, 74 x 64 x 32 mm, 42 g if solid
 PASS  tent_stake: one solid piece that fits the printer    1 piece, 34 x 34 x 200 mm, 24 g if solid
 PASS  s_hook: one solid piece that fits the printer        1 piece, 30 x 54 x 6 mm, 5 g if solid
 PASS  tube 1 nests into tube 0 (feet of beads included)    0.0 mm3, clicks left out
@@ -269,6 +269,7 @@ PASS  leg swings clear at 10 degrees                       0.0 mm3
 PASS  leg swings clear at 20 degrees                       0.0 mm3
 PASS  leg swings clear at 30 degrees                       0.0 mm3
 PASS  leg swings clear at 40 degrees                       0.0 mm3
-PASS  leg swings clear at 47 degrees                       0.0 mm3
+PASS  leg swings clear at 48 degrees                       0.0 mm3
+PASS  open foot sits flat on the ground                    3315 mm2 of sole, 250.0 mm below the can
 
 MESHES ALL PASS

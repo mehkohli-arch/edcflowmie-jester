@@ -2,7 +2,7 @@
 
 NSEC = 11; HS = 245; OD_TOP = 38.0; PW = 1.6; T = 0.5; GAP = 1.550; STEP = 3.150;
 COLP = 34; TONGUE = 15; EXT = 209.5; COLLAR_T = 1.200; BUMP = 1.850; COVER = 0.95; BASE_LIFT = 250; LEG_STAGES = 4;
-FOOT_R = 1.300; FOOT_H = 1.6; BAR_T = 3; LEG_ANGLE = 46.90;
+FOOT_R = 1.300; FOOT_H = 1.6; BAR_T = 3; LEG_ANGLE = 47.67; FOOT_END = 8.0;
 leg_len = 190; leg_od0 = 36.0; leg_pw = 2.4; leg_col = 30; LEG_CLR = 0.2; LEG_BUSH = 0.8; LEG_PIV = 34; FL_Z = 203; PIVOT_R = 78.5; PIVOT_Z = 229;
 function R0(k) = (OD_TOP + (NSEC - 1 - k)*2*STEP)/2;
 // bead = [tube, shape, z, petals, even_band, odd_band, small_band, letter, corner_r, height, face_r, letter_size]
