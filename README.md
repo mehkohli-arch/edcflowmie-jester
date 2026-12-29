@@ -33,3 +33,6 @@ The other scripts are shared helpers.
 | `STAR_R` | Flowstar size |
 
 Set `PREVONLY=1` to render previews only, without exporting STLs.
+
+## Also in this repo
+`kandi_totem/` is a separate project: a telescoping festival totem with petal beads and a duck on top. See its [README](kandi_totem/README.md).
